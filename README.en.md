@@ -46,9 +46,12 @@ fields are never touched.
 It needs an ATAK build that accepts third-party plugins: the developer `atak.apk` from the ATAK-CIV 4.6 SDK accepts it
 as is; the Google Play build only loads plugins signed through the TAK Product Center ([tak.gov](https://tak.gov/)).
 
-```bash
-adb install build/atak-es.apk
-```
+1. Install `build/atak-es.apk` on the device: open the file on the phone, or run `adb install build/atak-es.apk`.
+2. In ATAK, open **☰** (top right) → **Plugins**. If the list is empty, tap the refresh button and **OK**.
+3. Tick **ATAK en español** and tap **Load**. The interface switches to Spanish right away.
+
+After installing an update, ATAK unloads the plugin and asks to load it again: tap **OK**. To remove it, untick it or
+tap the red bin in its row.
 
 ## Build
 

@@ -70,11 +70,36 @@ Hace falta una versión de ATAK que acepte plugins de terceros:
 - **ATAK-CIV de Google Play**: solo carga plugins firmados por el TAK Product Center, así que habría que pasar el
   plugin por su proceso de firma ([tak.gov](https://tak.gov/)).
 
-```bash
-adb install build/atak-es.apk
-```
+### 1. Instalar el APK
 
-Al abrir ATAK, acepta cargar el plugin, o ve a *Ajustes → Plugins* y márcalo.
+El APK es `build/atak-es.apk` (ver [Compilar](#compilar)).
+
+- **En el móvil:** pásale el archivo (cable, correo, mensajería…), ábrelo desde el gestor de archivos y pulsa
+  *Instalar*. Si Android avisa de orígenes desconocidos, permite instalar desde esa app.
+- **Con adb** (móvil con depuración USB, o Waydroid):
+
+  ```bash
+  adb install build/atak-es.apk
+  ```
+
+  En Waydroid, si falla con `INSTALL_FAILED_VERIFICATION_FAILURE`, desactiva antes la verificación de
+  instalaciones por adb: `adb shell settings put global verifier_verify_adb_installs 0`.
+
+### 2. Cargarlo en ATAK
+
+1. Abre ATAK y toca **☰** (arriba a la derecha) → **Plugins**.
+2. Si la lista está vacía, pulsa el botón de refrescar (flechas azules) y luego **OK**.
+3. Marca la casilla de **ATAK en español** y pulsa **Load**.
+
+La interfaz cambia a español en el momento, sin reiniciar ATAK. A veces ATAK lo detecta solo al arrancar y pregunta
+*"Load plugin: ATAK en español"*: basta con pulsar **OK**.
+
+### Actualizar o quitar
+
+- **Actualizar:** instala el APK nuevo encima. ATAK descarga el plugin al actualizarse y pregunta si quieres volver a
+  cargarlo: pulsa **OK**.
+- **Desactivar:** quita la marca de su casilla en *Plugins*.
+- **Desinstalar:** pulsa la papelera roja de su fila en *Plugins*, o desinstálalo desde Android.
 
 ## Compilar
 
