@@ -1,5 +1,9 @@
 {
  "strings": {
+  "MARTI_sync_server": {
+   "en": "TAK Server",
+   "es": "TAK Server"
+  },
   "SPI_prompt": {
    "en": "Press the SPI button to toggle between movable and pinned state. Long press to remove.",
    "es": "Pulsa el botón SPI para alternar entre móvil y fijo. Mantén pulsado para eliminarlo."
@@ -11,6 +15,10 @@
   "Server_track_time_gap_title": {
    "en": "Server track time gap (minutes)",
    "es": "Separación temporal de tracks del servidor (minutos)"
+  },
+  "_5_line": {
+   "en": "5-Line",
+   "es": "5-Line"
   },
   "_8_tracks": {
    "en": "8 tracks",
@@ -88,6 +96,10 @@
    "en": "Tool Bar",
    "es": "Barra de herramientas"
   },
+  "actionbar_bloodhoundtool": {
+   "en": "Bloodhound",
+   "es": "Bloodhound"
+  },
   "actionbar_brightness": {
    "en": "Brightness",
    "es": "Brillo"
@@ -116,6 +128,10 @@
    "en": "Alert",
    "es": "Alerta"
   },
+  "actionbar_firetools": {
+   "en": "Digital Pointer",
+   "es": "Digital Pointer"
+  },
   "actionbar_first_person": {
    "en": "First Person",
    "es": "Primera persona"
@@ -123,6 +139,10 @@
   "actionbar_gallery": {
    "en": "Gallery",
    "es": "Galería"
+  },
+  "actionbar_geofence": {
+   "en": "Geofence",
+   "es": "Geofence"
   },
   "actionbar_goto": {
    "en": "GoTo",
@@ -140,6 +160,10 @@
    "en": "Maps",
    "es": "Mapas"
   },
+  "actionbar_missionpackage": {
+   "en": "Data Packages",
+   "es": "Data Packages"
+  },
   "actionbar_orientation": {
    "en": "Orientation",
    "es": "Orientación"
@@ -148,9 +172,21 @@
    "en": "Overlays",
    "es": "Capas"
   },
+  "actionbar_plugins": {
+   "en": "Plugins",
+   "es": "Plugins"
+  },
+  "actionbar_pointdropper": {
+   "en": "Point Dropper",
+   "es": "Point Dropper"
+  },
   "actionbar_quicknav": {
    "en": "Quick Nav",
    "es": "Navegación rápida"
+  },
+  "actionbar_quickpic": {
+   "en": "Quick Pic",
+   "es": "Quick Pic"
   },
   "actionbar_quit": {
    "en": "Quit",
@@ -312,6 +348,10 @@
    "en": "Address cannot be blank",
    "es": "La dirección no puede estar vacía"
   },
+  "address_colon": {
+   "en": "Address:",
+   "es": "Dirección:"
+  },
   "address_invalid_error": {
    "en": "Address is invalid %s",
    "es": "La dirección no es válida %s"
@@ -412,6 +452,10 @@
    "en": "Aircraft",
    "es": "Aeronave"
   },
+  "aircraft_title": {
+   "en": "Aircraft:",
+   "es": "Aeronave:"
+  },
   "airspace_coordination_area": {
    "en": "Airspace Coordination Area",
    "es": "Zona de coordinación del espacio aéreo"
@@ -451,6 +495,10 @@
   "altitude_jm": {
    "en": "Altitude",
    "es": "Altitud"
+  },
+  "altitude_title": {
+   "en": "Altitude:",
+   "es": "Altitud:"
   },
   "ambulance_choice": {
    "en": "A - Ambulatory",
@@ -558,7 +606,7 @@
   },
   "app_mgmt_filter_Current": {
    "en": "Current",
-   "es": "Al día"
+   "es": "Actual"
   },
   "app_mgmt_filter_NotCompatible": {
    "en": "Incompatible",
@@ -574,7 +622,7 @@
   },
   "app_mgmt_filter_available": {
    "en": "Available",
-   "es": "Disponibles"
+   "es": "Disponible"
   },
   "app_mgmt_filter_installed": {
    "en": "Installed",
@@ -582,7 +630,7 @@
   },
   "app_mgmt_filter_loaded": {
    "en": "Loaded",
-   "es": "Cargados"
+   "es": "Cargado"
   },
   "app_mgmt_filter_update_available": {
    "en": "Update available",
@@ -780,6 +828,14 @@
    "en": "Update Server SSL/TLS TrustStore Password",
    "es": "Contraseña del almacén de confianza SSL/TLS del servidor de actualizaciones"
   },
+  "app_plugin": {
+   "en": "App/Plugin",
+   "es": "App/Plugin"
+  },
+  "append": {
+   "en": "Append:",
+   "es": "Añadir:"
+  },
   "approx_time_nav": {
    "en": "Approx Time to Dest",
    "es": "Tiempo aprox. al destino"
@@ -940,6 +996,10 @@
    "en": "Availability",
    "es": "Disponibilidad"
   },
+  "availability_colon": {
+   "en": "Availability:",
+   "es": "Disponibilidad:"
+  },
   "available": {
    "en": "Available",
    "es": "Disponible"
@@ -1007,6 +1067,10 @@
   "bearing_jm": {
    "en": "Bearing",
    "es": "Azimut"
+  },
+  "bearing_title": {
+   "en": "Bearing:",
+   "es": "Azimut:"
   },
   "beginning_at": {
    "en": " beginning at ",
@@ -1184,6 +1248,10 @@
    "en": "Bloodhound object is invalid. Please try again.",
    "es": "El objeto de Bloodhound no es válido. Inténtalo de nuevo."
   },
+  "bloodhound_title": {
+   "en": "Bloodhound",
+   "es": "Bloodhound"
+  },
   "bloodhound_to": {
    "en": "Tap a map item to bloodhound to.",
    "es": "Toca el elemento del mapa al que hacer Bloodhound."
@@ -1328,13 +1396,25 @@
    "en": "Cache username",
    "es": "Guardar usuario"
   },
+  "cached_label": {
+   "en": "Cached:",
+   "es": "En caché:"
+  },
   "callforfire_text1": {
    "en": "Control Type",
    "es": "Tipo de control"
   },
+  "callforfire_text12": {
+   "en": "5-Line",
+   "es": "5-Line"
+  },
   "callforfire_text2": {
    "en": "Tgt Mark",
    "es": "Marca del objetivo"
+  },
+  "callforfire_text28": {
+   "en": "\nLaser Code: ",
+   "es": " Código láser: "
   },
   "callforfire_text3": {
    "en": "Friendly Mark",
@@ -1436,6 +1516,10 @@
    "en": "Distribution Statement A: Approved for public release; distribution is unlimited.",
    "es": "Declaración de distribución A: aprobado para su difusión pública; distribución ilimitada."
   },
+  "casevac_title": {
+   "en": "CaseVAC",
+   "es": "CASEVAC"
+  },
   "category": {
    "en": "Category",
    "es": "Categoría"
@@ -1480,6 +1564,10 @@
    "en": "Changing elevation from: ",
    "es": "Cambiando la elevación de: "
   },
+  "channel": {
+   "en": "Channel:",
+   "es": "Canal:"
+  },
   "channel_plural": {
    "en": "%d channels",
    "es": "%d canales"
@@ -1492,9 +1580,17 @@
    "en": "Channels Updated",
    "es": "Canales actualizados"
   },
+  "chat": {
+   "en": "Chat",
+   "es": "Chat"
+  },
   "chatPreference": {
    "en": "Chat Preferences",
    "es": "Preferencias de chat"
+  },
+  "chat_255_255_255_255_12345": {
+   "en": "Chat: 255.255.255.255:12345",
+   "es": "Chat: 255.255.255.255:12345"
   },
   "chat_message_no_recipients": {
    "en": "There are currently no online users in this group.",
@@ -1876,6 +1972,10 @@
    "en": "Color / Tinting",
    "es": "Color / tinte"
   },
+  "columns": {
+   "en": "Columns: ",
+   "es": "Columnas: "
+  },
   "comms_error": {
    "en": "Error Initializing Core Communication Library",
    "es": "Error al iniciar la biblioteca de comunicaciones"
@@ -2019,6 +2119,10 @@
   "connector_email": {
    "en": "Email",
    "es": "Correo electrónico"
+  },
+  "connector_geochat": {
+   "en": "GeoChat",
+   "es": "GeoChat"
   },
   "connector_phone": {
    "en": "Phone",
@@ -2195,6 +2299,14 @@
   "count": {
    "en": "Count",
    "es": "Cantidad"
+  },
+  "course": {
+   "en": "Course:",
+   "es": "Rumbo:"
+  },
+  "course_spaces": {
+   "en": " Course: ",
+   "es": " Rumbo: "
   },
   "crashlogs_summary": {
    "en": "Details about app crashes are recorded in directory: support/logs",
@@ -2443,6 +2555,10 @@
   "date": {
    "en": "Date",
    "es": "Fecha"
+  },
+  "date2": {
+   "en": "Date:",
+   "es": "Fecha:"
   },
   "date_lower": {
    "en": "date",
@@ -2704,6 +2820,10 @@
    "en": "Show Labels",
    "es": "Mostrar etiquetas"
   },
+  "details_text10": {
+   "en": "Color:",
+   "es": "Color:"
+  },
   "details_text11": {
    "en": "Opacity",
    "es": "Opacidad"
@@ -2795,6 +2915,10 @@
   "details_text33": {
    "en": "Narrow by geographic region",
    "es": "Filtrar por región geográfica"
+  },
+  "details_text34": {
+   "en": "0 deg",
+   "es": "0 grados"
   },
   "details_text35": {
    "en": "Map Item",
@@ -2928,6 +3052,10 @@
    "en": "TAK Server profile request failed",
    "es": "Falló la petición de perfil al TAK Server"
   },
+  "device_title": {
+   "en": "Device:",
+   "es": "Dispositivo:"
+  },
   "dex_options": {
    "en": "DEX Options",
    "es": "Opciones de DEX"
@@ -2939,6 +3067,10 @@
   "dimensions": {
    "en": "Dimensions",
    "es": "Dimensiones"
+  },
+  "dir_dist": {
+   "en": "Dir/Dist",
+   "es": "Dir/Dist"
   },
   "direction": {
    "en": "Direction ",
@@ -3056,6 +3188,10 @@
    "en": "Distance",
    "es": "Distancia"
   },
+  "distance2": {
+   "en": "Distance:",
+   "es": "Distancia:"
+  },
   "distance_lower": {
    "en": "distance",
    "es": "distancia"
@@ -3159,6 +3295,10 @@
   "download_tiles_min": {
    "en": "No tiles selected for download.",
    "es": "No hay teselas seleccionadas para descargar."
+  },
+  "downloading": {
+   "en": "Downloading:",
+   "es": "Descargando:"
   },
   "downloading_message": {
    "en": "Downloading…",
@@ -3295,6 +3435,10 @@
   "edit_track": {
    "en": "Edit Track",
    "es": "Editar track"
+  },
+  "elapsed2": {
+   "en": "Elapsed:",
+   "es": "Transcurrido:"
   },
   "elapsed_time": {
    "en": "Elapsed time",
@@ -3635,6 +3779,10 @@
   "equipment_vent_choice": {
    "en": "D - Ventilator",
    "es": "D - Respirador"
+  },
+  "error": {
+   "en": "Error",
+   "es": "Error"
   },
   "error_connecting": {
    "en": "Error connecting to ",
@@ -4212,9 +4360,17 @@
    "en": "FS System ",
    "es": "Sistema FS "
   },
+  "gain": {
+   "en": "Gain: ",
+   "es": "Ganancia: "
+  },
   "gain_1": {
    "en": "Gain",
    "es": "Subida"
+  },
+  "gain_2": {
+   "en": "Gain:",
+   "es": "Ganancia:"
   },
   "gallery_no_items": {
    "en": "No files in gallery…",
@@ -4584,6 +4740,10 @@
    "en": "#Hashtag",
    "es": "#Hashtag"
   },
+  "hashtags": {
+   "en": "Hashtags",
+   "es": "Hashtags"
+  },
   "head": {
    "en": "Head",
    "es": "Cabeza"
@@ -4599,6 +4759,10 @@
   "heading_jm": {
    "en": "Heading",
    "es": "Rumbo"
+  },
+  "heading_title": {
+   "en": "Heading:",
+   "es": "Rumbo:"
   },
   "heatmap": {
    "en": "Heatmap",
@@ -5188,6 +5352,10 @@
    "en": "Import file not found: %s",
    "es": "No se encuentra el archivo que importar: %s"
   },
+  "importmgr_interval": {
+   "en": "Interval:",
+   "es": "Intervalo:"
+  },
   "importmgr_invalid_kml": {
    "en": "Invalid KML: %s",
    "es": "KML no válido: %s"
@@ -5496,9 +5664,17 @@
    "en": "Intensity",
    "es": "Intensidad"
   },
+  "intensity_label": {
+   "en": "Intensity:",
+   "es": "Intensidad:"
+  },
   "internal_network_config_summary": {
    "en": "Attempt network configuration of a directly connected device.\nPlease Note: It is not recommended that ATAK handle the internal network configuration of USB ethernet devices. This is better handled by an external application such as the Network Monitor Application, which can be found under Preferences:Apps. External monitoring of the connection will better handle network disconnects and reconnects.",
    "es": "Intentar configurar la red de un dispositivo conectado directamente.\nNo se recomienda que ATAK se encargue de la configuración de red interna de los adaptadores Ethernet USB. Lo hace mejor una aplicación externa como Network Monitor, que está en Preferencias > Aplicaciones. Vigilar la conexión desde fuera gestiona mejor las desconexiones y reconexiones."
+  },
+  "intersection": {
+   "en": "Intersection:",
+   "es": "Intersección:"
   },
   "invalid_address": {
    "en": "Invalid Address",
@@ -5752,6 +5928,10 @@
    "en": "Laser Target Line",
    "es": "Línea láser-objetivo"
   },
+  "lasso": {
+   "en": "Lasso",
+   "es": "Lasso"
+  },
   "lasso_area_prompt": {
    "en": "Drag to draw lasso around the area of interest.",
    "es": "Arrastra para rodear con el Lasso la zona de interés."
@@ -5775,6 +5955,10 @@
   "latitude": {
    "en": "Latitude",
    "es": "Latitud"
+  },
+  "latitude_title": {
+   "en": "Latitude:",
+   "es": "Latitud:"
   },
   "launch": {
    "en": "Launch",
@@ -5956,6 +6140,10 @@
    "en": "Enter High Block Altitude (Feet)",
    "es": "Altitud superior del bloque (pies)"
   },
+  "linenine_text7": {
+   "en": "Egress:",
+   "es": "Salida:"
+  },
   "linenine_text8": {
    "en": "Select a Custom Egress from the Map.",
    "es": "Elige en el mapa una salida personalizada."
@@ -6052,6 +6240,10 @@
    "en": "Local File",
    "es": "Archivo local"
   },
+  "local_label": {
+   "en": "Local:",
+   "es": "Local:"
+  },
   "local_sd": {
    "en": "Local SD",
    "es": "SD local"
@@ -6066,7 +6258,7 @@
   },
   "location2": {
    "en": "Location",
-   "es": "Posición"
+   "es": "Ubicación"
   },
   "locationPreferences": {
    "en": "Location Preferences",
@@ -6180,9 +6372,17 @@
    "en": "Longitude",
    "es": "Longitud"
   },
+  "longitude_title": {
+   "en": "Longitude:",
+   "es": "Longitud:"
+  },
   "loss_1": {
    "en": "Loss",
    "es": "Bajada"
+  },
+  "loss_2": {
+   "en": "Loss:",
+   "es": "Pérdida:"
   },
   "low": {
    "en": "Low",
@@ -6332,6 +6532,10 @@
    "en": "Mechanism of Injury",
    "es": "Mecanismo de la lesión"
   },
+  "medevac_brief": {
+   "en": "MEDEVAC/CASEVAC Brief",
+   "es": "Informe MEDEVAC/CASEVAC"
+  },
   "media": {
    "en": "Attachments",
    "es": "Adjuntos"
@@ -6399,6 +6603,10 @@
   "mgrs_hint1": {
    "en": "Square",
    "es": "Cuadrado"
+  },
+  "mgrs_hint2": {
+   "en": "Easting/Northing",
+   "es": "Este/Norte"
   },
   "mgrs_location": {
    "en": "MGRS Location",
@@ -6672,9 +6880,17 @@
    "en": "Modified By:",
    "es": "Modificado por:"
   },
+  "mission_package_name": {
+   "en": "Data Package",
+   "es": "Data Package"
+  },
   "mission_package_name_cannot_be_blank": {
    "en": "%1$s name cannot be blank.",
    "es": "El nombre de %1$s no puede estar vacío."
+  },
+  "mission_package_name_plural": {
+   "en": "Data Packages",
+   "es": "Data Packages"
   },
   "mission_package_no_files_selected_quick_send_cancelled": {
    "en": "No files selected. Quick Send cancelled…",
@@ -6930,7 +7146,7 @@
   },
   "mist_i_burn_abbr": {
    "en": "Burn",
-   "es": "Quem"
+   "es": "Quemadura"
   },
   "mist_i_deformity": {
    "en": "Deformity",
@@ -6994,7 +7210,7 @@
   },
   "mist_i_stab_abbr": {
    "en": "Stab",
-   "es": "Puñal"
+   "es": "Puñalada"
   },
   "mist_i_tourniquet": {
    "en": "Tourniquet",
@@ -7010,7 +7226,7 @@
   },
   "mist_m_blast_abbr": {
    "en": "Blast",
-   "es": "Explos"
+   "es": "Explosión"
   },
   "mist_m_blunt": {
    "en": "Blunt Trauma",
@@ -7026,7 +7242,7 @@
   },
   "mist_m_burn_abbr": {
    "en": "Burn",
-   "es": "Quem"
+   "es": "Quemadura"
   },
   "mist_m_chemical": {
    "en": "Chemical",
@@ -7050,7 +7266,11 @@
   },
   "mist_m_crush_abbr": {
    "en": "Crush",
-   "es": "Aplast"
+   "es": "Aplastamiento"
+  },
+  "mist_m_fall": {
+   "en": "Fall/MVA",
+   "es": "Caída/accidente de tráfico"
   },
   "mist_m_fall_abbr": {
    "en": "Fall",
@@ -7072,6 +7292,10 @@
    "en": "FragS",
    "es": "MetrU"
   },
+  "mist_m_gsw": {
+   "en": "Bullet/GSW",
+   "es": "Bala/herida de bala"
+  },
   "mist_m_gsw_abbr": {
    "en": "Bullet",
    "es": "Bala"
@@ -7083,6 +7307,10 @@
   "mist_m_heat_abbr": {
    "en": "Heat",
    "es": "Calor"
+  },
+  "mist_m_knife": {
+   "en": "Knife/Edge",
+   "es": "Cuchillo/arma blanca"
   },
   "mist_m_knife_abbr": {
    "en": "Knife",
@@ -7104,9 +7332,17 @@
    "en": "Rad",
    "es": "Rad"
   },
+  "mist_m_smoke": {
+   "en": "Smoke/Inhalation",
+   "es": "Humo/inhalación"
+  },
   "mist_m_smoke_abbr": {
    "en": "Smoke",
    "es": "Humo"
+  },
+  "mist_m_sting": {
+   "en": "Sting/Bite",
+   "es": "Picadura/mordedura"
   },
   "mist_m_sting_abbr": {
    "en": "Sting",
@@ -7156,6 +7392,14 @@
    "en": "Pulse Strength",
    "es": "Fuerza del pulso"
   },
+  "mist_s_pulse_strong": {
+   "en": "Strong/Steady",
+   "es": "Fuerte/regular"
+  },
+  "mist_s_pulse_weak": {
+   "en": "Weak/Rapid",
+   "es": "Débil/rápido"
+  },
   "mist_s_pupil_constricted": {
    "en": "Constricted",
    "es": "Contraídas"
@@ -7170,7 +7414,7 @@
   },
   "mist_s_pupil_normal": {
    "en": "Normal",
-   "es": "Normales"
+   "es": "Normal"
   },
   "mist_s_radial_has": {
    "en": "Has Radial",
@@ -7184,9 +7428,17 @@
    "en": "No Radial",
    "es": "Sin pulso radial"
   },
+  "mist_s_skin_cold": {
+   "en": "Cold/Clammy",
+   "es": "Fría/húmeda"
+  },
   "mist_s_skin_label": {
    "en": "Skin",
    "es": "Piel"
+  },
+  "mist_s_skin_warm": {
+   "en": "Warm/Moist",
+   "es": "Caliente/sudorosa"
   },
   "mobile": {
    "en": "Mobile",
@@ -7208,9 +7460,17 @@
    "en": "Flip Y/Z",
    "es": "Invertir Y/Z"
   },
+  "model_projection": {
+   "en": "Projection:",
+   "es": "Proyección:"
+  },
   "modify_contact_settings": {
    "en": "Modify contact settings",
    "es": "Cambiar ajustes del contacto"
+  },
+  "module": {
+   "en": "Module:",
+   "es": "Módulo:"
   },
   "monitor": {
    "en": "Monitor",
@@ -7291,6 +7551,18 @@
   "munitions_text2": {
    "en": " Munitions",
    "es": " Municiones"
+  },
+  "munitions_text4": {
+   "en": "Count: ",
+   "es": "Cantidad: "
+  },
+  "munitions_text5": {
+   "en": "Timing: ",
+   "es": "Temporización: "
+  },
+  "munitions_text6": {
+   "en": "Munitions:\n",
+   "es": "Municiones: "
   },
   "must_select_emergency_type": {
    "en": "Must select an emergency type first",
@@ -7418,7 +7690,7 @@
   },
   "nav_cue_stop": {
    "en": "Stop",
-   "es": "Para"
+   "es": "Detener"
   },
   "nav_cue_turn_left": {
    "en": "Turn Left",
@@ -7508,6 +7780,14 @@
    "en": "Pre-Planning",
    "es": "Planificación previa"
   },
+  "new_rab_layout_bearing": {
+   "en": "Bearing:",
+   "es": "Azimut:"
+  },
+  "new_rab_layout_range": {
+   "en": "Range:",
+   "es": "Distancia:"
+  },
   "new_text": {
    "en": "New",
    "es": "Nuevo"
@@ -7519,6 +7799,10 @@
   "next": {
    "en": "Next",
    "es": "Siguiente"
+  },
+  "next_cp": {
+   "en": "Next:",
+   "es": "Siguiente:"
   },
   "next_restart": {
    "en": "Setting will take effect on restart",
@@ -7608,6 +7892,10 @@
    "en": "Location Format Type",
    "es": "Formato de la posición"
   },
+  "nineline_text18": {
+   "en": "9-Line ",
+   "es": "9-Line "
+  },
   "nineline_text2": {
    "en": "Label",
    "es": "Etiqueta"
@@ -7623,6 +7911,10 @@
   "nineline_text22": {
    "en": "Aimpoints ",
    "es": "Puntos de mira "
+  },
+  "nineline_text23": {
+   "en": " Elevation: ",
+   "es": " Elevación: "
   },
   "nineline_text25": {
    "en": "Remove Surface-to-air Threat",
@@ -7656,6 +7948,10 @@
    "en": "Surface-to-air Threat ",
    "es": "Amenaza superficie-aire "
   },
+  "nineline_text32": {
+   "en": "Show: ",
+   "es": "Mostrar: "
+  },
   "nineline_text33": {
    "en": "Surface To Air Threat 1",
    "es": "Amenaza superficie-aire 1"
@@ -7683,6 +7979,10 @@
   "nineline_text39": {
    "en": " OR RECIPROCAL",
    "es": " O RECÍPROCO"
+  },
+  "nineline_text4": {
+   "en": "Remarks/Restrictions",
+   "es": "Observaciones/restricciones"
   },
   "nineline_text40": {
    "en": "Final Attack Heading: ",
@@ -7779,6 +8079,10 @@
   "nineline_text7": {
    "en": "Target Description",
    "es": "Descripción del objetivo"
+  },
+  "nineline_text73": {
+   "en": "Code:",
+   "es": "Código:"
   },
   "nineline_text74": {
    "en": "Block",
@@ -8276,6 +8580,10 @@
    "en": "# Alerts: %d",
    "es": "N.º de alertas: %d"
   },
+  "number_title": {
+   "en": "Number:",
+   "es": "Número:"
+  },
   "number_tracking": {
    "en": "# Tracking: %d",
    "es": "N.º seguidos: %d"
@@ -8323,6 +8631,10 @@
   "offscreenIndPreferences": {
    "en": "Off-Screen Indicators Preferences",
    "es": "Preferencias de indicadores fuera de pantalla"
+  },
+  "offset": {
+   "en": "Offset: ",
+   "es": "Desplazamiento: "
   },
   "ok": {
    "en": "OK",
@@ -8392,6 +8704,10 @@
    "en": "Outline",
    "es": "Contorno"
   },
+  "outline_colon": {
+   "en": "Outline:",
+   "es": "Contorno:"
+  },
   "outline_only": {
    "en": "Outline Only",
    "es": "Solo contorno"
@@ -8428,6 +8744,10 @@
    "en": "Overlays",
    "es": "Capas"
   },
+  "overwrite": {
+   "en": "Overwrite: ",
+   "es": "Sobrescribir: "
+  },
   "overwrite_existing": {
    "en": "Overwrite Existing Attachment?",
    "es": "¿Sobrescribir el adjunto existente?"
@@ -8460,6 +8780,14 @@
    "en": "Parachute Name:",
    "es": "Nombre del paracaídas:"
   },
+  "pass": {
+   "en": "Pass:",
+   "es": "Pasada:"
+  },
+  "passphrase": {
+   "en": "Passphrase:",
+   "es": "Frase de contraseña:"
+  },
   "password": {
    "en": "password",
    "es": "contraseña"
@@ -8468,9 +8796,17 @@
    "en": "Password",
    "es": "Contraseña"
   },
+  "password_colon": {
+   "en": "Password:",
+   "es": "Contraseña:"
+  },
   "password_hint": {
    "en": "Password (optional)",
    "es": "Contraseña (opcional)"
+  },
+  "password_nw": {
+   "en": "Password:",
+   "es": "Contraseña:"
   },
   "path": {
    "en": "Path",
@@ -8523,6 +8859,10 @@
   "pitch_fmt": {
    "en": "Pitch: %s",
    "es": "Cabeceo: %s"
+  },
+  "pitch_title": {
+   "en": "Pitch:",
+   "es": "Cabeceo:"
   },
   "place_local_spi": {
    "en": "Place Local SPI",
@@ -8583,6 +8923,10 @@
   "pointDroppingBehavior": {
    "en": "Point Dropping Behavior",
    "es": "Comportamiento al colocar puntos"
+  },
+  "point_255_255_255_255_12345": {
+   "en": "Point: 255.255.255.255:12345",
+   "es": "Punto: 255.255.255.255:12345"
   },
   "point_dropper_hint1": {
    "en": "Point Dropper Hints",
@@ -8860,6 +9204,10 @@
    "en": "Pallet Title",
    "es": "Título de la paleta"
   },
+  "point_dropper_title": {
+   "en": "Point Dropper",
+   "es": "Point Dropper"
+  },
   "pointer_jm": {
    "en": "Pointer",
    "es": "Puntero"
@@ -9126,7 +9474,7 @@
   },
   "preferences_route_watercraft": {
    "en": "Watercraft",
-   "es": "En embarcación"
+   "es": "Embarcación"
   },
   "preferences_route_watercraft_off_route_bubble_title": {
    "en": "Watercraft Off Route Bubble Radius",
@@ -10954,7 +11302,7 @@
   },
   "preferences_text87": {
    "en": "Contact Preferences",
-   "es": "Preferencias de contacto"
+   "es": "Preferencias de contactos"
   },
   "preferences_text88": {
    "en": "Publish Phone Number",
@@ -11023,6 +11371,10 @@
   "preset": {
    "en": "Preset",
    "es": "Predefinido"
+  },
+  "preset_colon": {
+   "en": "Preset:",
+   "es": "Preajuste:"
   },
   "prev_nav": {
    "en": "Prev",
@@ -11179,6 +11531,10 @@
   "quick_pic_preferences": {
    "en": "Quick Pic Preferences",
    "es": "Preferencias de Quick Pic"
+  },
+  "quick_pic_title": {
+   "en": "Quick Pic",
+   "es": "Quick Pic"
   },
   "quick_select_spi": {
    "en": "Quick Select SPI",
@@ -11392,6 +11748,10 @@
    "en": "Not Monitoring",
    "es": "Sin vigilar"
   },
+  "radio_online": {
+   "en": "online: ",
+   "es": "en línea: "
+  },
   "radio_physical_connection_between_rover_and_eud_disappeared": {
    "en": "The physical network connection between the %s and the EUD has disappeared.",
    "es": "Ha desaparecido la conexión de red física entre el %s y el EUD."
@@ -11403,6 +11763,10 @@
   "radio_physical_connection_disappeared": {
    "en": "error physical network has disappeared…",
    "es": "error: ha desaparecido la red física…"
+  },
+  "radio_port": {
+   "en": " Port: ",
+   "es": " Puerto: "
   },
   "radio_ppp_hpw_details1": {
    "en": "Harris Vulos SA only works in CT Mode\nFor SA over legacy PPP/HPW cable\n\n\n",
@@ -11484,6 +11848,10 @@
    "en": "Uncheck to Set Static Address",
    "es": "Desmárcalo para poner una dirección estática"
   },
+  "radio_using": {
+   "en": "using: ",
+   "es": "usando: "
+  },
   "radio_verify_network_addressing": {
    "en": "Please verify that the network addressing is correct for the EUD connected to the device.",
    "es": "Comprueba que las direcciones de red son correctas para el EUD conectado al dispositivo."
@@ -11495,6 +11863,10 @@
   "radius_1_to_40000": {
    "en": "Radius must be between 1 and 40000 meters",
    "es": "El radio tiene que estar entre 1 y 40000 metros"
+  },
+  "radius_label": {
+   "en": "Radius:",
+   "es": "Radio:"
   },
   "radius_m": {
    "en": "Radius (m)",
@@ -11516,9 +11888,17 @@
    "en": "(range 500-4000, default 1500)",
    "es": "(rango 500-4000, por defecto 1500)"
   },
+  "range_and_bearing_title": {
+   "en": "Range & Bearing",
+   "es": "Range & Bearing"
+  },
   "range_jm": {
    "en": "Range",
    "es": "Distancia"
+  },
+  "range_title": {
+   "en": "Range:",
+   "es": "Distancia:"
   },
   "raw": {
    "en": "Raw",
@@ -11643,6 +12023,22 @@
   "reading_model": {
    "en": "Reading '%s'…",
    "es": "Leyendo '%s'…"
+  },
+  "readout_text15": {
+   "en": "9-Line CAS Brief",
+   "es": "Informe 9-Line CAS"
+  },
+  "readout_text17": {
+   "en": "Danger Close: ",
+   "es": "Danger Close: "
+  },
+  "readout_text18": {
+   "en": "Commander's Initials: ",
+   "es": "Iniciales del comandante: "
+  },
+  "readout_text3": {
+   "en": "Ordnance Requested: \n",
+   "es": "Munición solicitada:  "
   },
   "really_quit_msg": {
    "en": "Do you want to quit?",
@@ -12080,6 +12476,10 @@
    "en": "Largest ring bigger than the maximum circle radius allowed",
    "es": "El anillo mayor supera el radio de círculo máximo permitido"
   },
+  "rocket_missile": {
+   "en": "Rocket/Missile",
+   "es": "Cohete/misil"
+  },
   "role": {
    "en": "Role",
    "es": "Rol"
@@ -12091,6 +12491,10 @@
   "roll_fmt": {
    "en": "Roll: %s",
    "es": "Alabeo: %s"
+  },
+  "roll_title": {
+   "en": "Roll:",
+   "es": "Alabeo:"
   },
   "rotate": {
    "en": "Rotate",
@@ -12143,6 +12547,10 @@
   "route_cannot_remove_waypoint": {
    "en": "Cannot remove checkpoint: %s",
    "es": "No se puede quitar el punto de control: %s"
+  },
+  "route_dest": {
+   "en": "Dest:",
+   "es": "Destino:"
   },
   "route_download_range": {
    "en": "Route Download Range (m)",
@@ -12316,6 +12724,10 @@
    "en": "Select Route Type",
    "es": "Elegir tipo de ruta"
   },
+  "route_start": {
+   "en": "Start:",
+   "es": "Inicio:"
+  },
   "route_zoom_in_prompt": {
    "en": "Zoom in to edit vertices.",
    "es": "Acerca el mapa para editar los vértices."
@@ -12367,6 +12779,10 @@
   "routes_text17": {
    "en": " exported to: ",
    "es": " exportada a: "
+  },
+  "routes_text18": {
+   "en": " Route: ",
+   "es": " Ruta: "
   },
   "routes_text19": {
    "en": "Failed to create route",
@@ -12487,6 +12903,10 @@
   "rover_sideband_klv": {
    "en": "Rover Sideband KLV",
    "es": "KLV en banda lateral del Rover"
+  },
+  "rows": {
+   "en": "Rows: ",
+   "es": "Filas: "
   },
   "rubber_sheet": {
    "en": "Rubber Sheet",
@@ -12796,6 +13216,10 @@
    "en": "Select Viewshed",
    "es": "Elegir cuenca visual"
   },
+  "select_with_colon": {
+   "en": "Select:",
+   "es": "Seleccionar:"
+  },
   "select_zone": {
    "en": "Select a Zone Area from the Map.",
    "es": "Elige una zona en el mapa."
@@ -12903,6 +13327,14 @@
   "sensor_range_meters": {
    "en": "Sensor Range Length (m)",
    "es": "Alcance del sensor (m)"
+  },
+  "sensor_title": {
+   "en": "Sensor:",
+   "es": "Sensor:"
+  },
+  "sent": {
+   "en": " sent: ",
+   "es": " enviados: "
   },
   "server": {
    "en": "Server",
@@ -13112,6 +13544,14 @@
    "en": "Size",
    "es": "Tamaño"
   },
+  "size2": {
+   "en": "Size: ",
+   "es": "Tamaño: "
+  },
+  "size3": {
+   "en": "Size:",
+   "es": "Tamaño:"
+  },
   "size_lower": {
    "en": "size",
    "es": "tamaño"
@@ -13126,11 +13566,15 @@
   },
   "slant_clear": {
    "en": "Clear",
-   "es": "Despejado"
+   "es": "Borrar"
   },
   "slant_review": {
    "en": "Needs Review",
    "es": "Por revisar"
+  },
+  "slope": {
+   "en": "Slope: ",
+   "es": "Pendiente: "
   },
   "slow_forward": {
    "en": "Slow Forward",
@@ -13164,6 +13608,10 @@
    "en": "South West",
    "es": "Suroeste"
   },
+  "spacing": {
+   "en": "Spacing:",
+   "es": "Espaciado:"
+  },
   "spec_tool_pref": {
    "en": "Specific Tool Preferences",
    "es": "Preferencias de herramientas concretas"
@@ -13175,6 +13623,14 @@
   "speed": {
    "en": "Speed",
    "es": "Velocidad"
+  },
+  "speed_spaces": {
+   "en": " Speed: ",
+   "es": " Velocidad: "
+  },
+  "speed_title": {
+   "en": "Speed:",
+   "es": "Velocidad:"
   },
   "spi_redx_fah": {
    "en": "SPI/RedX FAH Width",
@@ -13195,6 +13651,10 @@
   "splash_loading": {
    "en": "Loading…",
    "es": "Cargando…"
+  },
+  "spot_map": {
+   "en": "Spot Map",
+   "es": "Spot Map"
   },
   "square": {
    "en": "Square",
@@ -13247,6 +13707,10 @@
   "status": {
    "en": "Status",
    "es": "Estado"
+  },
+  "status_colon": {
+   "en": "Status:",
+   "es": "Estado:"
   },
   "status_disconnected": {
    "en": "Status: Disconnected",
@@ -13315,6 +13779,10 @@
   "style": {
    "en": "Style",
    "es": "Estilo"
+  },
+  "subdirectory": {
+   "en": " subdirectory.",
+   "es": " subdirectorio."
   },
   "submit": {
    "en": "Submit",
@@ -13492,6 +13960,10 @@
    "en": "Target Number",
    "es": "Número de objetivo"
   },
+  "target_title": {
+   "en": "Target:",
+   "es": "Objetivo:"
+  },
   "teams": {
    "en": "Teams",
    "es": "Equipos"
@@ -13592,6 +14064,10 @@
    "en": "Time",
    "es": "Hora"
   },
+  "time2": {
+   "en": "Time:",
+   "es": "Hora:"
+  },
   "time_to_target": {
    "en": "Time to Target",
    "es": "Tiempo al objetivo"
@@ -13603,6 +14079,10 @@
   "title": {
    "en": "Title",
    "es": "Título"
+  },
+  "title2": {
+   "en": "Title:",
+   "es": "Título:"
   },
   "title_bloodhound_details": {
    "en": "Bloodhound Details",
@@ -13840,6 +14320,26 @@
    "en": "Tools Preferences",
    "es": "Preferencias de herramientas"
   },
+  "total": {
+   "en": "Total",
+   "es": "Total"
+  },
+  "track": {
+   "en": "Track",
+   "es": "Track"
+  },
+  "trackHistoryPreferences": {
+   "en": "Track History Preferences",
+   "es": "Preferencias del historial de tracks"
+  },
+  "trackHistoryTitleLocal": {
+   "en": "Track Search - Local Device",
+   "es": "Búsqueda de tracks - dispositivo local"
+  },
+  "trackHistoryTitleServer": {
+   "en": "Track Search",
+   "es": "Búsqueda de tracks"
+  },
   "track_details": {
    "en": "Track Details",
    "es": "Detalles del track"
@@ -13935,6 +14435,10 @@
   "tracking": {
    "en": "Tracking",
    "es": "Seguimiento"
+  },
+  "tracks": {
+   "en": " tracks",
+   "es": " tracks"
   },
   "tracks_exported": {
    "en": "Tracks Exported: ",
@@ -14276,6 +14780,10 @@
    "en": "Use Your Location in the Background",
    "es": "Usar tu posición en segundo plano"
   },
+  "user": {
+   "en": "User:",
+   "es": "Usuario:"
+  },
   "user2": {
    "en": "User",
    "es": "Usuario"
@@ -14324,9 +14832,17 @@
    "en": "Username",
    "es": "Usuario"
   },
+  "username_colon": {
+   "en": "Username:",
+   "es": "Nombre de usuario:"
+  },
   "username_hint": {
    "en": "Username (optional)",
    "es": "Usuario (opcional)"
+  },
+  "username_nw": {
+   "en": "Username:",
+   "es": "Nombre de usuario:"
   },
   "usertouchPreferences": {
    "en": "User Touch Preferences",
@@ -14503,6 +15019,10 @@
   "video_text22": {
    "en": "Video Overlay Feature",
    "es": "Superposición de vídeo"
+  },
+  "video_text23": {
+   "en": "Tap to engage the video overlay feature when the video has 4 corner points. When the video tool is minimized, this will allow for the video to be overlayed on the map. When the tool is reopened, the video will return to the tool. Note: The video overlay will only be as good as the corner coordinates transmitted from the platform.\n\n\nThe video must contain either\n MISB STD 0601 Offset Corner Latitude Point 1 (Tag 26)\n MISB STD 0601 Offset Corner Longitude Point 1 (Tag 27)\n MISB STD 0601 Offset Corner Latitude Point 2 (Tag 28)\n MISB STD 0601 Offset Corner Longitude Point 2 (Tag 29)\n MISB STD 0601 Offset Corner Latitude Point 3 (Tag 30)\n MISB STD 0601 Offset Corner Longitude Point 3 (Tag 31)\n MISB STD 0601 Offset Corner Latitude Point 4 (Tag 32)\n MISB STD 0601 Offset Corner Longitude Point 4 (Tag 33)\n \n\n\t\t— or —\n\n MISB EG 0104 Corner Latitude Point 1 (UL \t060E2B34010101030701020103070100)\n MISB EG 0104 Corner Longitude Point 1 (UL \t060E2B340101010307010201030B0100)\n MISB EG 0104 Corner Latitude Point 2 (UL \t060E2B34010101030701020103080100)\n MISB EG 0104 Corner Longitude Point 2 (UL \t060E2B340101010307010201030C0100)\n MISB EG 0104 Corner Latitude Point 3 (UL \t060E2B34010101030701020103090100)\n MISB EG 0104 Corner Longitude Point 3 (UL \t060E2B340101010307010201030D0100)\n MISB EG 0104 Corner Latitude Point 4 (UL \t060E2B340101010307010201030A0100)\n MISB EG 0104 Corner Longitude Point 4 (UL \t060E2B340101010307010201030E0100)",
+   "es": "Toca para activar la superposición del vídeo cuando el vídeo tiene las 4 esquinas. Al minimizar la herramienta de vídeo, el vídeo se superpone en el mapa. Al volver a abrir la herramienta, el vídeo vuelve a ella. Nota: la superposición solo será tan precisa como las coordenadas de las esquinas que envíe la plataforma.\n\n\nEl vídeo debe contener\n MISB STD 0601 Offset Corner Latitude Point 1 (Tag 26)\n MISB STD 0601 Offset Corner Longitude Point 1 (Tag 27)\n MISB STD 0601 Offset Corner Latitude Point 2 (Tag 28)\n MISB STD 0601 Offset Corner Longitude Point 2 (Tag 29)\n MISB STD 0601 Offset Corner Latitude Point 3 (Tag 30)\n MISB STD 0601 Offset Corner Longitude Point 3 (Tag 31)\n MISB STD 0601 Offset Corner Latitude Point 4 (Tag 32)\n MISB STD 0601 Offset Corner Longitude Point 4 (Tag 33)\n \n\n\t\t— o —\n\n MISB EG 0104 Corner Latitude Point 1 (UL \t060E2B34010101030701020103070100)\n MISB EG 0104 Corner Longitude Point 1 (UL \t060E2B340101010307010201030B0100)\n MISB EG 0104 Corner Latitude Point 2 (UL \t060E2B34010101030701020103080100)\n MISB EG 0104 Corner Longitude Point 2 (UL \t060E2B340101010307010201030C0100)\n MISB EG 0104 Corner Latitude Point 3 (UL \t060E2B34010101030701020103090100)\n MISB EG 0104 Corner Longitude Point 3 (UL \t060E2B340101010307010201030D0100)\n MISB EG 0104 Corner Latitude Point 4 (UL \t060E2B340101010307010201030A0100)\n MISB EG 0104 Corner Longitude Point 4 (UL \t060E2B340101010307010201030E0100)"
   },
   "video_text24": {
    "en": "No Video",

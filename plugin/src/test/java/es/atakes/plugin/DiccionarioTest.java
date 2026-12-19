@@ -27,6 +27,7 @@ public class DiccionarioTest {
         d.anadir("%s", "%s");
         d.anadir("%1$s %2$s", "%2$s %1$s");
         d.anadir("Cancel", "Cancelar");
+        d.anadir("My Preferences", "Mis preferencias");
         d.ordenar();
 
         igual("Ajustes", d.traducir("Settings"), "exacto");
@@ -41,6 +42,9 @@ public class DiccionarioTest {
         igual("Descargando x.zip de BRAVO", d.traducir("Downloading x.zip from BRAVO"), "dos huecos");
         igual("Cargando… 45%", d.traducir("Loading… 45%"), "porcentaje literal");
         igual(null, d.traducir("hola mundo"), "no aplica patrones sin texto fijo");
+        igual("Ajustes/Mis preferencias", d.traducir("Settings/My Preferences"), "ruta de menús");
+        igual(null, d.traducir("Settings/ALPHA-1"), "ruta con un trozo desconocido");
+        igual(null, d.traducir("km/h"), "no parte unidades");
 
         System.out.println(fallos == 0 ? "\nTodo bien" : "\n" + fallos + " fallos");
         System.exit(fallos == 0 ? 0 : 1);

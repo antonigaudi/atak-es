@@ -47,6 +47,7 @@ def main():
         sys.exit(__doc__)
     fuente = json.load(open(sys.argv[1], encoding="utf-8"))
     errores, avisos = [], []
+    vistos = {}
     salida = {"strings": {}, "arrays": {}}
 
     for nombre, e in fuente.get("strings", {}).items():
@@ -59,6 +60,12 @@ def main():
             if t.lower() in e["en"].lower() and t.lower() not in es.lower():
                 avisos.append(f"string/{nombre}: falta «{t}» → {es!r}")
         salida["strings"][nombre] = es
+        # En pantalla solo se ve el texto, no el recurso: un mismo texto en
+        # inglés tiene que traducirse siempre igual.
+        previo = vistos.setdefault(e["en"], (nombre, es))
+        if previo[1] != es:
+            errores.append(f"string/{nombre}: «{e['en']}» ya se traduce como {previo[1]!r} "
+                           f"en {previo[0]}, aquí como {es!r}")
 
     for nombre, e in fuente.get("arrays", {}).items():
         es = e.get("es")

@@ -8,13 +8,17 @@ Descripciones, ajustes, avisos y diálogos en español. Bloodhound, Geofence y c
 🇪🇸 Español · [🇬🇧 English](README.en.md)
 
 ![Licencia: GPL-3.0](https://img.shields.io/badge/licencia-GPL--3.0--or--later-blue?style=for-the-badge)
-![Estado: en pruebas](https://img.shields.io/badge/estado-en_pruebas-orange?style=for-the-badge)
+![Estado: probado en ATAK 4.6](https://img.shields.io/badge/estado-probado_en_ATAK_4.6-2ea44f?style=for-the-badge)
 
 ![ATAK-CIV 4.6](https://img.shields.io/badge/ATAK--CIV-4.6-6b7d2b?style=flat-square)
-![Textos traducidos](https://img.shields.io/badge/textos-3748-555?style=flat-square)
+![Textos traducidos](https://img.shields.io/badge/textos-3878-555?style=flat-square)
 ![Sin Gradle](https://img.shields.io/badge/compila-sin_Gradle-555?style=flat-square)
 
 [Glosario](GLOSARIO.md) · [Cómo funciona](#cómo-funciona) · [Compilar](#compilar) · [Limitaciones](#limitaciones)
+
+<img src="docs/img/ajustes-bloodhound.png" width="100%" alt="Ajustes de Bloodhound en ATAK-CIV traducidos al español por atak-es">
+
+<img src="docs/img/menu-herramientas.png" width="100%" alt="Menú de herramientas de ATAK-CIV en español, con Geofence, Data Packages y Quick Pic en inglés">
 
 </div>
 
@@ -26,7 +30,7 @@ Además, unos mil textos siguen en inglés.
 
 **atak-es** sustituye esa traducción por una revisada a mano:
 
-- **3748 textos y 39 listas de opciones** traducidos: ajustes, descripciones, avisos, diálogos y menús.
+- **3878 textos y 39 listas de opciones** traducidos: ajustes, descripciones, avisos, diálogos y menús.
 - **Los nombres de herramientas no se traducen**: Bloodhound, Geofence, GeoChat, Data Package, Point Dropper,
   Range & Bearing, Red X, Quick Pic, Lasso, 9-Line, CASEVAC… Los genéricos sí: *Contacts → Contactos*,
   *Routes → Rutas*, *Settings → Ajustes*. Los criterios están en el [glosario](GLOSARIO.md).

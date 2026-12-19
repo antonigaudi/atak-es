@@ -179,8 +179,33 @@ final class Diccionario {
                     break;
             }
         }
+        if (r == null && s.indexOf('/') > 0)
+            r = ruta(s);
         cache.put(s, r == null ? SIN_TRADUCCION : r);
         return r;
+    }
+
+    /**
+     * Rutas de menús como "Settings/My Preferences": se traducen por trozos,
+     * pero solo si todos los trozos son textos conocidos.
+     */
+    private String ruta(String s) {
+        String[] partes = s.split("/", -1);
+        if (partes.length < 2)
+            return null;
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < partes.length; i++) {
+            String p = partes[i];
+            String t = exactos.get(p);
+            if (t == null && salidas.contains(p))
+                t = p;
+            if (t == null)
+                return null;
+            if (i > 0)
+                sb.append('/');
+            sb.append(t);
+        }
+        return sb.toString();
     }
 
     private static String leer(InputStream in) throws Exception {

@@ -8,11 +8,13 @@ Descriptions, settings, alerts and dialogs in Spanish. Bloodhound, Geofence and 
 [🇪🇸 Español](README.md) · 🇬🇧 English
 
 ![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=for-the-badge)
-![Status: testing](https://img.shields.io/badge/status-testing-orange?style=for-the-badge)
+![Status: tested in ATAK 4.6](https://img.shields.io/badge/status-tested_in_ATAK_4.6-2ea44f?style=for-the-badge)
 
 ![ATAK-CIV 4.6](https://img.shields.io/badge/ATAK--CIV-4.6-6b7d2b?style=flat-square)
-![Translated strings](https://img.shields.io/badge/strings-3748-555?style=flat-square)
+![Translated strings](https://img.shields.io/badge/strings-3878-555?style=flat-square)
 ![No Gradle](https://img.shields.io/badge/builds-without_Gradle-555?style=flat-square)
+
+<img src="docs/img/ajustes-bloodhound.png" width="100%" alt="ATAK-CIV Bloodhound settings translated into Spanish by atak-es">
 
 </div>
 
@@ -24,7 +26,7 @@ thousand strings are still in English.
 
 **atak-es** replaces it with a hand-reviewed translation:
 
-- **3748 strings and 39 option lists**: settings, descriptions, alerts, dialogs and menus.
+- **3878 strings and 39 option lists**: settings, descriptions, alerts, dialogs and menus.
 - **Tool names stay in English** (Bloodhound, Geofence, GeoChat, Data Package, Point Dropper, Range & Bearing, Red X,
   Quick Pic, Lasso, 9-Line, CASEVAC…). Generic names are translated. See the [glossary](GLOSARIO.md).
 - **Works with Android set to English or Spanish.** It recognises both the original text and ATAK's machine
