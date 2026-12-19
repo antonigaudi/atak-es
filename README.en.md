@@ -14,7 +14,7 @@ Descriptions, settings, alerts and dialogs in Spanish. Bloodhound, Geofence and 
 ![Translated strings](https://img.shields.io/badge/strings-3878-555?style=flat-square)
 ![No Gradle](https://img.shields.io/badge/builds-without_Gradle-555?style=flat-square)
 
-<img src="docs/img/ajustes-bloodhound.png" width="100%" alt="ATAK-CIV Bloodhound settings translated into Spanish by atak-es">
+<img src="docs/img/capturas/ajustes-bloodhound.png" width="100%" alt="ATAK-CIV Bloodhound settings translated into Spanish by atak-es">
 
 </div>
 
@@ -49,6 +49,9 @@ as is; the Google Play build only loads plugins signed through the TAK Product C
 1. Install `build/atak-es.apk` on the device: open the file on the phone, or run `adb install build/atak-es.apk`.
 2. In ATAK, open **☰** (top right) → **Plugins**. If the list is empty, tap the refresh button and **OK**.
 3. Tick **ATAK en español** and tap **Load**. The interface switches to Spanish right away.
+
+To load it automatically every time ATAK starts, enable **Plugin loading** (*Carga de plugins*) under the gear icon
+of that same screen. More screenshots in [docs/CAPTURAS.md](docs/CAPTURAS.md).
 
 After installing an update, ATAK unloads the plugin and asks to load it again: tap **OK**. To remove it, untick it or
 tap the red bin in its row.

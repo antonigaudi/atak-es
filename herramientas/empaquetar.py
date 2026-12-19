@@ -6,7 +6,10 @@ inglés ("en") y nuestra traducción ("es"). El plugin solo necesita nombre -> e
 
 Comprobaciones (si alguna falla, no se genera nada):
   - los especificadores de formato (%s, %1$d…) son los mismos en "en" y en "es";
-  - las listas traducidas tienen tantos elementos como las originales.
+  - las listas traducidas tienen tantos elementos como las originales;
+  - un mismo texto en inglés se traduce siempre igual.
+La sección "codigo" recoge textos que ATAK escribe en su código y no en sus
+recursos, como {"%d Items": "%d elementos"}.
 Avisa (sin fallar) si un término del glosario que se mantiene en inglés falta en
 la traducción.
 
@@ -74,6 +77,12 @@ def main():
         if len(es) != len(e["en"]):
             errores.append(f"array/{nombre}: {len(es)} elementos, el original tiene {len(e['en'])}")
         salida["arrays"][nombre] = es
+
+    # Textos escritos en el código de ATAK (no son recursos): {"en": "es"}.
+    for en, es in fuente.get("codigo", {}).items():
+        if especificadores(en) != especificadores(es):
+            errores.append(f"codigo: formato distinto\n   en: {en!r}\n   es: {es!r}")
+        salida.setdefault("codigo", {})[en] = es
 
     for a in avisos:
         print("aviso:", a)

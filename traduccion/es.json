@@ -16060,5 +16060,20 @@
     "Personalizado"
    ]
   }
+ },
+ "codigo": {
+  "%d Item": "%d elemento",
+  "%d Items": "%d elementos",
+  "%d Item (%d including sub-items)": "%d elemento (%d con subelementos)",
+  "%d Items (%d including sub-items)": "%d elementos (%d con subelementos)",
+  "%d tiles": "%d teselas",
+  "Other Overlays": "Otras capas",
+  "%s MB cached": "%s MB en caché",
+  "%s MB local %s MB cached": "%s MB locales, %s MB en caché",
+  "%s MB local": "%s MB locales",
+  "%dh %dm ago": "hace %dh %dm",
+  "%dm %ds ago": "hace %dm %ds",
+  "%ds ago": "hace %ds",
+  "Adjust Toolbar Preferences": "Ajustar preferencias de la barra de herramientas"
  }
 }

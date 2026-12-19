@@ -28,6 +28,11 @@ public class DiccionarioTest {
         d.anadir("%1$s %2$s", "%2$s %1$s");
         d.anadir("Cancel", "Cancelar");
         d.anadir("My Preferences", "Mis preferencias");
+        d.anadir("%d Items", "%d elementos");
+        d.anadir("%s MB cached", "%s MB en caché");
+        d.anadir("Last Updated: ", "Última actualización: ");
+        d.anadir("%dh %dm ago", "hace %dh %dm");
+        d.anadir("%d Items (%d including sub-items)", "%d elementos (%d con subelementos)");
         d.ordenar();
 
         igual("Ajustes", d.traducir("Settings"), "exacto");
@@ -45,6 +50,11 @@ public class DiccionarioTest {
         igual("Ajustes/Mis preferencias", d.traducir("Settings/My Preferences"), "ruta de menús");
         igual(null, d.traducir("Settings/ALPHA-1"), "ruta con un trozo desconocido");
         igual(null, d.traducir("km/h"), "no parte unidades");
+        igual("4 elementos", d.traducir("4 Items"), "%d con número");
+        igual("9.1 MB en caché ", d.traducir("9.1 MB cached "), "patrón con espacio al final");
+        igual("Última actualización: hace 2h 2m", d.traducir("Last Updated: 2h 2m ago"), "patrón dentro de un hueco");
+        igual(null, d.traducir("Mis Items"), "%d no atrapa palabras");
+        igual("3 elementos (9 con subelementos)", d.traducir("3 Items (9 including sub-items)"), "dos %d");
 
         System.out.println(fallos == 0 ? "\nTodo bien" : "\n" + fallos + " fallos");
         System.exit(fallos == 0 ? 0 : 1);

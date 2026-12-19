@@ -100,6 +100,17 @@ final class Diccionario {
             }
         }
 
+        // Textos que ATAK escribe directamente en su código, sin recurso:
+        // texto original en inglés -> traducción.
+        JSONObject codigo = json.optJSONObject("codigo");
+        if (codigo != null) {
+            Iterator<String> it = codigo.keys();
+            while (it.hasNext()) {
+                String en = it.next();
+                d.anadir(en, codigo.getString(en));
+            }
+        }
+
         d.ordenar();
         return d;
     }
@@ -172,17 +183,29 @@ final class Diccionario {
                 r = s.substring(0, ini) + tt + s.substring(ini + st.length());
             }
         }
-        if (r == null) {
-            for (Patron p : patrones) {
-                r = p.aplicar(s, this);
-                if (r != null)
-                    break;
+        if (r == null)
+            r = conPatrones(s);
+        // "9.1 MB cached ": los espacios de los extremos se conservan.
+        if (r == null && !st.equals(s) && !st.isEmpty()) {
+            String tt = conPatrones(st);
+            if (tt != null) {
+                int ini = s.indexOf(st);
+                r = s.substring(0, ini) + tt + s.substring(ini + st.length());
             }
         }
         if (r == null && s.indexOf('/') > 0)
             r = ruta(s);
         cache.put(s, r == null ? SIN_TRADUCCION : r);
         return r;
+    }
+
+    private String conPatrones(String s) {
+        for (Patron p : patrones) {
+            String r = p.aplicar(s, this);
+            if (r != null)
+                return r;
+        }
+        return null;
     }
 
     /**
@@ -254,7 +277,14 @@ final class Diccionario {
                     literal++;
                 } else {
                     int arg = m.group(1) != null ? Integer.parseInt(m.group(1)) : ++siguiente;
-                    re.append("(.+?)");
+                    // %d y %f solo aceptan números: "%d Items" no debe atrapar "Mis Items".
+                    char tipo = m.group(2).charAt(0);
+                    if (tipo == 'd')
+                        re.append("(-?\\d+)");
+                    else if (tipo == 'f')
+                        re.append("(-?[\\d.,]+)");
+                    else
+                        re.append("(.+?)");
                     args.put(arg, ++grupo);
                 }
                 pos = m.end();
@@ -296,8 +326,12 @@ final class Diccionario {
                     String valor = "";
                     if (arg < grupoDeArg.length && grupoDeArg[arg] > 0)
                         valor = mm.group(grupoDeArg[arg]);
-                    // Un hueco puede contener a su vez un texto de ATAK ("Delete %s?").
+                    // Un hueco puede contener a su vez un texto de ATAK ("Delete %s?")
+                    // o algo que encaje en otro patrón ("Last Updated: 2h 2m ago").
+                    // Siempre es más corto que s, así que la recursión termina.
                     String v = dic.exactos.get(valor);
+                    if (v == null && valor.length() < s.length())
+                        v = dic.conPatrones(valor);
                     out.append(v != null ? v : valor);
                 }
                 pos = m.end();

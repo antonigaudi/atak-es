@@ -14,11 +14,11 @@ Descripciones, ajustes, avisos y diálogos en español. Bloodhound, Geofence y c
 ![Textos traducidos](https://img.shields.io/badge/textos-3878-555?style=flat-square)
 ![Sin Gradle](https://img.shields.io/badge/compila-sin_Gradle-555?style=flat-square)
 
-[Glosario](GLOSARIO.md) · [Cómo funciona](#cómo-funciona) · [Compilar](#compilar) · [Limitaciones](#limitaciones)
+[Capturas](docs/CAPTURAS.md) · [Glosario](GLOSARIO.md) · [Cómo funciona](#cómo-funciona) · [Compilar](#compilar) · [Limitaciones](#limitaciones)
 
-<img src="docs/img/ajustes-bloodhound.png" width="100%" alt="Ajustes de Bloodhound en ATAK-CIV traducidos al español por atak-es">
+<img src="docs/img/capturas/ajustes-bloodhound.png" width="100%" alt="Ajustes de Bloodhound en ATAK-CIV traducidos al español por atak-es">
 
-<img src="docs/img/menu-herramientas.png" width="100%" alt="Menú de herramientas de ATAK-CIV en español, con Geofence, Data Packages y Quick Pic en inglés">
+<img src="docs/img/capturas/menu-herramientas.jpg" width="100%" alt="Menú de herramientas de ATAK-CIV en español, con Geofence, Data Packages y Quick Pic en inglés">
 
 </div>
 
@@ -94,6 +94,9 @@ El APK es `build/atak-es.apk` (ver [Compilar](#compilar)).
 La interfaz cambia a español en el momento, sin reiniciar ATAK. A veces ATAK lo detecta solo al arrancar y pregunta
 *"Load plugin: ATAK en español"*: basta con pulsar **OK**.
 
+Para que se cargue solo cada vez que abres ATAK, activa **Carga de plugins** en el engranaje de esa misma pantalla
+(*Preferencias de gestión de paquetes TAK*). Si no, después de cerrar ATAK hay que volver a marcarlo.
+
 ### Actualizar o quitar
 
 - **Actualizar:** instala el APK nuevo encima. ATAK descarga el plugin al actualizarse y pregunta si quieres volver a
@@ -131,6 +134,10 @@ Todo está en [`traduccion/es.json`](traduccion/es.json). Cada texto tiene el or
 Cambia el `es`, ejecuta `herramientas/probar.sh` y vuelve a compilar. Las comprobaciones fallan si una traducción no
 tiene los mismos huecos (`%s`, `%1$d`…) que el original, y avisan si se ha traducido un nombre del glosario que debe
 quedarse en inglés.
+
+Algunos textos no son recursos de ATAK sino que están escritos en su código (por ejemplo *"4 Items"* o *"9.1 MB
+cached"*). Esos van en la sección `codigo` de `es.json`, con el texto original como clave: `"%d Items": "%d
+elementos"`. Para encontrarlos, con el plugin cargado: `adb shell uiautomator dump` y buscar el texto en el XML.
 
 Para otra versión de ATAK, `herramientas/extraer_textos.py atak.apk traduccion/fuente.json` saca todos sus textos.
 
