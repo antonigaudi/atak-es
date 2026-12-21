@@ -6,6 +6,8 @@
 Descripciones, ajustes, avisos y diálogos en español. Bloodhound, Geofence y compañía siguen llamándose igual.**
 
 🇪🇸 Español · [🇬🇧 English](README.en.md)
+<br>
+También en: [Català](https://github.com/antonigaudi/atak-ca) · [Galego](https://github.com/antonigaudi/atak-gl) · [Euskara](https://github.com/antonigaudi/atak-eu) · [Italiano](https://github.com/antonigaudi/atak-it) · [Português](https://github.com/antonigaudi/atak-pt)
 
 ![Licencia: GPL-3.0](https://img.shields.io/badge/licencia-GPL--3.0--or--later-blue?style=for-the-badge)
 ![Estado: probado en ATAK 4.6](https://img.shields.io/badge/estado-probado_en_ATAK_4.6-2ea44f?style=for-the-badge)

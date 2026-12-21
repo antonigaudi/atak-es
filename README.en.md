@@ -6,6 +6,8 @@
 Descriptions, settings, alerts and dialogs in Spanish. Bloodhound, Geofence and friends keep their names.**
 
 [🇪🇸 Español](README.md) · 🇬🇧 English
+<br>
+Also in: [Català](https://github.com/antonigaudi/atak-ca) · [Galego](https://github.com/antonigaudi/atak-gl) · [Euskara](https://github.com/antonigaudi/atak-eu) · [Italiano](https://github.com/antonigaudi/atak-it) · [Português](https://github.com/antonigaudi/atak-pt)
 
 ![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=for-the-badge)
 ![Status: tested in ATAK 4.6](https://img.shields.io/badge/status-tested_in_ATAK_4.6-2ea44f?style=for-the-badge)
