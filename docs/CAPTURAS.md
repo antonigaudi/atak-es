@@ -3,7 +3,7 @@
 # Capturas
 
 **ATAK-CIV 4.6.0.5 con el plugin atak-es cargado.**<br>
-Los nombres de herramientas (Bloodhound, Geofence, Data Packages, Quick Pic…) se quedan en inglés a propósito: ver el
+Los nombres de herramientas (Bloodhound, Geofence, Data Packages, Quick Pic, Rubber Sheet…) se quedan en inglés a propósito: ver el
 [glosario](../GLOSARIO.md).
 
 [← Volver al README](../README.md)
@@ -12,7 +12,7 @@ Los nombres de herramientas (Bloodhound, Geofence, Data Packages, Quick Pic…) 
 
 ## Menú de herramientas
 
-<img src="img/capturas/menu-herramientas.jpg" width="100%" alt="Menú de herramientas de ATAK en español: Alerta, Brillo, Borrar contenido, Contactos, Data Packages, Digital Pointer, Herramientas de dibujo, Elevación, Primera persona, Galería, Geofence, Ir a, Importar, Seleccionar con Lasso, Orientación, Plugins, Navegación rápida, Quick Pic, Control de radios, Herramientas de distancia, Intersección inversa, Rutas, Lámina elástica, Historial de tracks, Vídeo, Ajustes y Salir">
+<img src="img/capturas/menu-herramientas.jpg" width="100%" alt="Menú de herramientas de ATAK en español: Alerta, Brillo, Borrar contenido, Contactos, Data Packages, Digital Pointer, Herramientas de dibujo, Elevación, Primera persona, Galería, Geofence, Ir a, Importar, Seleccionar con Lasso, Orientación, Plugins, Navegación rápida, Quick Pic, Control de radios, Herramientas de distancia, Intersección inversa, Rutas, Rubber Sheet, Historial de tracks, Vídeo, Ajustes y Salir">
 
 ## Ajustes
 

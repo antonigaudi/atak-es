@@ -15,6 +15,7 @@ Nombres propios de herramientas y jerga que los usuarios de ATAK reconocen tal c
 | Point Dropper | herramienta de colocar puntos |
 | Range & Bearing (R&B) | herramienta de distancia y azimut |
 | Red X, Quick Pic, Lasso, Digital Pointer | |
+| Rubber Sheet, Rubber Model | superponer y ajustar imágenes y modelos 3D en el mapa |
 | Jumpmaster, Spot Map | |
 | 9-Line, 5-Line, CASEVAC, MEDEVAC, CAS | formatos militares |
 | TAK Server, TAK, ATAK, WinTAK, iTAK | |
