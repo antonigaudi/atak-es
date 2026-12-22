@@ -1414,7 +1414,7 @@
   },
   "callforfire_text28": {
    "en": "\nLaser Code: ",
-   "es": " Código láser: "
+   "es": "\nCódigo láser: "
   },
   "callforfire_text3": {
    "en": "Friendly Mark",
@@ -4362,7 +4362,7 @@
   },
   "gain": {
    "en": "Gain: ",
-   "es": "Ganancia: "
+   "es": "Subida: "
   },
   "gain_1": {
    "en": "Gain",
@@ -4370,7 +4370,7 @@
   },
   "gain_2": {
    "en": "Gain:",
-   "es": "Ganancia:"
+   "es": "Subida:"
   },
   "gallery_no_items": {
    "en": "No files in gallery…",
@@ -6382,7 +6382,7 @@
   },
   "loss_2": {
    "en": "Loss:",
-   "es": "Pérdida:"
+   "es": "Bajada:"
   },
   "low": {
    "en": "Low",
@@ -7562,7 +7562,7 @@
   },
   "munitions_text6": {
    "en": "Munitions:\n",
-   "es": "Municiones: "
+   "es": "Municiones:\n"
   },
   "must_select_emergency_type": {
    "en": "Must select an emergency type first",
@@ -12038,7 +12038,7 @@
   },
   "readout_text3": {
    "en": "Ordnance Requested: \n",
-   "es": "Munición solicitada:  "
+   "es": "Munición solicitada: \n"
   },
   "really_quit_msg": {
    "en": "Do you want to quit?",
@@ -15722,7 +15722,7 @@
    ],
    "es": [
     "Usuarios TAK",
-    "Aliados",
+    "Aliado",
     "Hostiles",
     "Personalizado",
     "Todos"
@@ -15736,8 +15736,8 @@
    ],
    "es": [
     "Entrada",
-    "Salida",
-    "Ambas"
+    "Salir",
+    "Ambos"
    ]
   },
   "grid_type_names": {
@@ -15957,7 +15957,7 @@
     "Continua",
     "Interrumpida",
     "No estándar",
-    "Ninguna"
+    "Ninguno"
    ]
   },
   "self_coord_display_names": {
@@ -16075,5 +16075,14 @@
   "%dm %ds ago": "hace %dm %ds",
   "%ds ago": "hace %ds",
   "Adjust Toolbar Preferences": "Ajustar preferencias de la barra de herramientas"
- }
+ },
+ "preferidos": [
+  "title",
+  "title2",
+  "import_manager",
+  "elevation_tools_title",
+  "video_player_title",
+  "mission_package_name",
+  "civ_fire_tools_title"
+ ]
 }
